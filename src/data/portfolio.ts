@@ -266,14 +266,14 @@ export const portfolioData: Record<Lang, PortfolioContent> = {
       subtitle: "隨捲軸推進檢視跨區域企業系統重構與關鍵生產環境交付紀錄",
       items: [
         {
-          id: "arbor-2025",
-          period: "2025 — PRESENT",
+          id: "arbor-2021",
+          period: "2021.04 — PRESENT",
           status: "ACTIVE PRODUCTION",
-          role: "Full-Stack & Backend Software Engineer",
+          role: "Section Chief · Full-Stack & Backend Software Engineer",
           organization: "ARBOR Technology Corp. (磐儀科技)",
           location: "Taipei, Taiwan · Global 5 Regions",
           summary:
-            "主導跨國多區域企業核心平台從零建置與遺留系統重構，涵蓋全球 eRMA 售後維修平台、MES/ERP 資料庫整合服務與內部人才招募系統。",
+            "2021 年 4 月入職，2024 年 4 月升任課長。主導跨國多區域企業核心平台從零建置與遺留系統重構，涵蓋全球 eRMA 售後維修平台、MES/ERP 資料庫整合服務與內部人才招募系統。",
           deliverables: [
             {
               module: "Global Multi-Region eRMA Platform",
@@ -523,14 +523,14 @@ export const portfolioData: Record<Lang, PortfolioContent> = {
         "Scroll-linked record of enterprise architecture modernizations and production rollouts",
       items: [
         {
-          id: "arbor-2025",
-          period: "2025 — PRESENT",
+          id: "arbor-2021",
+          period: "2021.04 — PRESENT",
           status: "ACTIVE PRODUCTION",
-          role: "Full-Stack & Backend Software Engineer",
+          role: "Section Chief · Full-Stack & Backend Software Engineer",
           organization: "ARBOR Technology Corp.",
           location: "Taipei, Taiwan · Global 5 Regions",
           summary:
-            "Leading greenfield platform architecture and legacy system modernization across global eRMA, MES/ERP integration services, and internal recruiting tools.",
+            "Joined in April 2021 and promoted to Section Chief in April 2024. Leading greenfield platform architecture and legacy system modernization across global eRMA, MES/ERP integration services, and internal recruiting tools.",
           deliverables: [
             {
               module: "Global Multi-Region eRMA Platform",
@@ -778,14 +778,14 @@ export const portfolioData: Record<Lang, PortfolioContent> = {
       subtitle: "スクロール連動タイムラインで振り返る基幹システム刷新と本番導入実績",
       items: [
         {
-          id: "arbor-2025",
-          period: "2025 — PRESENT",
+          id: "arbor-2021",
+          period: "2021.04 — PRESENT",
           status: "ACTIVE PRODUCTION",
-          role: "Full-Stack & Backend Software Engineer",
+          role: "Section Chief · Full-Stack & Backend Software Engineer",
           organization: "ARBOR Technology Corp. (磐儀科技)",
           location: "台北・グローバル 5 拠点",
           summary:
-            "グローバル 5 拠点向け eRMA 基盤の新規設計、MES/ERP 連携サービスのリファクタリング、および社内採用システムの構築を主導。",
+            "2021年4月入社、2024年4月に課長へ昇進。グローバル 5 拠点向け eRMA 基盤の新規設計、MES/ERP 連携サービスのリファクタリング、および社内採用システムの構築を主導。",
           deliverables: [
             {
               module: "Global Multi-Region eRMA Platform",
